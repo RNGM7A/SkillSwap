@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&display=swap" rel="stylesheet"/>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: #ffffff;
+    width: 600px;
+    height: 180px;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .icon {
+    width: 68px;
+    height: 68px;
+    background: #00AEEF;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 24px rgba(0,174,239,0.35);
+  }
+  .wordmark {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+  .skill {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 42px;
+    color: #0F0F0F;
+    letter-spacing: -1.5px;
+  }
+  .swap {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 42px;
+    color: #00AEEF;
+    letter-spacing: -1.5px;
+    margin-top: -4px;
+  }
+  .tagline {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    color: #6B6B6B;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="logo">
+  <!-- Icon: two circular arrows (swap motif) -->
+  <div class="icon">
+    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Top arrow: left to right -->
+      <path d="M8 14 C8 10 12 7 17 7 L28 7" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <polyline points="24,3 28,7 24,11" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <!-- Bottom arrow: right to left -->
+      <path d="M32 26 C32 30 28 33 23 33 L12 33" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <polyline points="16,29 12,33 16,37" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+  </div>
+  <!-- Wordmark -->
+  <div class="wordmark">
+    <div style="display:flex; gap:0; align-items:baseline;">
+      <span class="skill">Skill</span><span class="swap">Swap</span>
+    </div>
+    <div class="tagline">Teach · Learn · Exchange</div>
+  </div>
+</div>
+</body>
+</html>
